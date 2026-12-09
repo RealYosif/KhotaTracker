@@ -659,5 +659,189 @@ svg { display: block; width: 1.25rem; height: 1.25rem; }
   *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; }
 }
 
+/* KHOTA logo color palette */
+:root {
+  --background: #08080a;
+  --surface: #14111b;
+  --text: #f6f3fa;
+  --muted: #b9b0c6;
+  --soft: #93869f;
+  --gold: #9b82b8;
+  --gold-light: #d4bfe9;
+  --line: #9b82b833;
+}
 
+.site-header {
+  background: #100d16dd;
+  border-bottom-color: #9b82b81f;
+}
+
+.header-order {
+  border-color: #9b82b861;
+}
+
+.header-order:hover {
+  background: #9b82b814;
+}
+
+.stage-ambient {
+  background:
+    radial-gradient(
+      ellipse 45% 59% at 72% 44%,
+      #382c45 0%, #211929 37%, transparent 100%
+    ),
+    radial-gradient(
+      ellipse 70% 22% at 78% 88%,
+      #19111f 0%, transparent 95%
+    ),
+    var(--background);
+}
+
+.stage-media::before {
+  background: radial-gradient(
+    ellipse at center, #9b82b81a 0%, transparent 71%
+  );
+}
+
+.title-separator {
+  background: #9b82b859;
+}
+
+.hero-subtitle {
+  color: #f0eaf6;
+}
+
+.origin-badge {
+  border-color: #9b82b831;
+  background: #9b82b80a;
+  color: #d9cbe7;
+}
+
+.origin-divider {
+  border-left-color: #9b82b845;
+}
+
+.chapter-card {
+  border-color: #9b82b829;
+  border-top-color: #c8afe048;
+  background: linear-gradient(135deg, #241c2ee8, #151019e0 85%);
+}
+
+.chapter-card p {
+  color: #cec5d8;
+}
+
+.chapter-card strong {
+  color: #eee2f8;
+}
+
+.scroll-cue {
+  color: #d0c5db;
+}
+
+.scroll-mouse {
+  border-color: #b69acfa8;
+}
+
+.story-nav {
+  color: #b7a9c4;
+}
+
+.story-progress {
+  background: #9b82b833;
+}
+
+.specs-section {
+  border-top-color: #9b82b826;
+  background: radial-gradient(
+    ellipse at 65% 0, #211829 0%, #0e0b12 68%
+  );
+}
+
+.spec-card {
+  border-color: #9b82b82e;
+  background: linear-gradient(140deg, #261c30d9, #151019 92%);
+}
+
+.spec-icon {
+  border-color: #9b82b838;
+  background: #9b82b80b;
+}
+
+.spec-card dt {
+  color: #cdb6e2;
+}
+
+.spec-card dd {
+  color: #f6f0fa;
+}
+
+.spec-card dd span {
+  color: #bfb1cc;
+}
+
+.shop-section {
+  border-top-color: #9b82b826;
+  background: radial-gradient(
+    ellipse 63% 100% at 50% 0%,
+    #30213d 0%, #1b1422 51%, #08080a 100%
+  );
+}
+
+.shop-inner > p {
+  color: #c9bdd4;
+}
+
+.button-order {
+  color: #17101e;
+  background: #9b82b8;
+}
+
+.button-order:hover {
+  background: #bca2d6;
+}
+
+.button-discord {
+  color: #f2eafa;
+  border-color: #9b82b885;
+  background: #9b82b824;
+}
+
+.button-discord svg {
+  color: #d4bfe9;
+}
+
+.button-discord:hover {
+  background: #9b82b845;
+  border-color: #c8afe0;
+}
+
+.site-footer {
+  color: #b4a5c1;
+  border-top-color: #9b82b826;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .is-scrolling .sequence-loader {
+    border-color: #9b82b842;
+    background: #1c1423e8;
+    color: #f0e8f6;
+  }
+
+  .sequence-loader progress,
+  .sequence-loader progress::-webkit-progress-bar {
+    background: #9b82b833;
+  }
+}
+
+@media (max-width: 760px) {
+  .stage-ambient {
+    background:
+      radial-gradient(
+        ellipse 87% 49% at 50% 35%,
+        #382b45 0%, #231a2d 39%, transparent 100%
+      ),
+      var(--background);
+  }
+}
 
