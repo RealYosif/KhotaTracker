@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#08080a">
+  <meta name="description" content="KhotaVR (خُطى) full-body tracking hardware. Designed, engineered and assembled in Saudi Arabia.">
+  <title>KhotaVR | Precision Full-Body Tracking</title>
+  <link rel="icon" href="./assets/khota-logo.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css">
+  <script defer src="./script.js"></script>
+</head>
+<body>
+  <svg class="icon-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="icon-bag" viewBox="0 0 24 24">
+      <path d="M5 8h14l1.3 12H3.7L5 8Zm4 1V6a3 3 0 0 1 6 0v3" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="icon-discord" viewBox="0 0 24 24">
+      <path fill="currentColor" d="M20.3 5.5a20 20 0 0 0-4.9-1.6l-.6 1.2a19 19 0 0 0-5.6 0l-.6-1.2a20 20 0 0 0-4.9 1.6C.6 10 .1 14.4.4 18.7a21 21 0 0 0 6 3l1.3-2.2-1.7-.8.4-.4a14 14 0 0 0 11.2 0l.5.4-1.8.8 1.3 2.2a21 21 0 0 0 6-3c.5-5-1-9.3-3.3-13.2ZM8.2 15.9c-1 0-1.8-1-1.8-2.1 0-1.2.8-2.1 1.8-2.1s1.8.9 1.8 2.1c0 1.1-.8 2.1-1.8 2.1Zm7.6 0c-1 0-1.8-1-1.8-2.1 0-1.2.8-2.1 1.8-2.1s1.9.9 1.9 2.1c0 1.1-.9 2.1-1.9 2.1Z"/>
+    </symbol>
+    <symbol id="icon-radio" viewBox="0 0 24 24">
+      <path d="M3.5 8.5a13 13 0 0 1 17 0m-14.3 3a9 9 0 0 1 11.6 0m-8.9 3a5 5 0 0 1 6.2 0" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+      <circle cx="12" cy="18" r="1.15" fill="currentColor"/>
+    </symbol>
+    <symbol id="icon-sensor" viewBox="0 0 24 24">
+      <rect x="6" y="6" width="12" height="12" rx="2" stroke="currentColor" stroke-width="1.5" fill="none"/>
+      <rect x="9.5" y="9.5" width="5" height="5" rx="1" stroke="currentColor" stroke-width="1.35" fill="none"/>
+      <path d="M9 3v3m6-3v3M9 18v3m6-3v3M3 9h3m-3 6h3m12-6h3m-3 6h3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="icon-headset" viewBox="0 0 24 24">
+      <path d="M6.2 7h11.6c2 0 3.7 1.7 3.7 3.7v2.6c0 2-1.6 3.7-3.7 3.7H15l-3-2.4L9 17H6.2a3.7 3.7 0 0 1-3.7-3.7v-2.6C2.5 8.7 4.2 7 6.2 7Z" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linejoin="round"/>
+      <path d="M7 11.7h2.1m5.8 0H17" stroke="currentColor" stroke-width="1.55" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="icon-origin" viewBox="0 0 24 24">
+      <path d="M19 10.2c0 4.4-7 10.1-7 10.1s-7-5.7-7-10.1a7 7 0 1 1 14 0Z" stroke="currentColor" stroke-width="1.5" fill="none"/>
+      <circle cx="12" cy="10" r="2.35" stroke="currentColor" stroke-width="1.5" fill="none"/>
+    </symbol>
+  </svg>
+
+  <a class="skip-link" href="#specs">Skip to hardware specs</a>
+
+  <header class="site-header">
+    <div class="header-inner shell">
+      <a class="brand" href="#overview" aria-label="KhotaVR home">
+        <img class="brand-emblem" src="./assets/khota-logo.png" width="34" height="34" alt="">
+        <span class="brand-name">Khota<span>VR</span></span>
+      </a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a class="nav-overview" href="#overview">Overview</a>
+        <a href="#specs">Specs</a>
+      </nav>
+      <a class="header-order" href="#shop">Order<span> now</span></a>
+    </div>
+  </header>
+
+  <main>
+    <div class="story-track" id="overview">
+      <div class="story-stage">
+        <div class="stage-ambient" aria-hidden="true"></div>
+        <figure class="stage-media">
+          <img class="tracker-poster" src="./assets/tracker-poster.webp" width="900" height="900"
+               alt="Black KhotaVR tracker with integrated strap loops and two indicator lights" fetchpriority="high">
+          <canvas id="tracker-canvas" role="img" aria-label="Scroll-controlled view of the KhotaVR tracker" aria-hidden="true"></canvas>
+        </figure>
+
+        <div class="story-inner shell">
+          <!-- Percent windows and chapter targets are also defined in script.js. -->
+          <section class="chapter chapter-hero" aria-labelledby="hero-title">
+            <h1 id="hero-title">
+              <span class="title-latin">KHOTA&nbsp;VR</span>
+              <span class="title-separator" aria-hidden="true"></span>
+              <span class="title-arabic" lang="ar" dir="rtl">خُطى</span>
+            </h1>
+            <p class="hero-subtitle">Precision Full-Body Tracking.<br><span>Engineered without compromise.</span></p>
+            <p class="origin-badge">
+              <span class="origin-copy"><img class="origin-flag" src="./assets/saudi-flag.svg" alt="" width="16" height="12"> Proudly Made in Saudi Arabia</span>
+              <span class="origin-divider" aria-hidden="true"></span>
+              <span class="origin-arabic" lang="ar" dir="rtl">صُنع بفخر في السعودية</span>
+            </p>
+          </section>
+
+          <section class="chapter chapter-card" id="architecture" aria-labelledby="architecture-title">
+            <h2 id="architecture-title">Next-Gen Sensor Fusion</h2>
+            <p>Powered by the ultra-low-latency <strong>nRF52840</strong> wireless chip, flagship <strong>LSM6DSV</strong> IMU, and <strong>QMC6309</strong> magnetometer for drift-free tracking.</p>
+          </section>
+
+          <section class="chapter chapter-card" id="comfort" aria-labelledby="comfort-title">
+            <h2 id="comfort-title">Featherweight.<br>Built to Move.</h2>
+            <p>Ultra-compact custom enclosure designed for hours of comfortable VRChat and motion-capture sessions. Full SlimeVR ecosystem compatibility.</p>
+          </section>
+
+          <section class="chapter chapter-card" id="power" aria-labelledby="power-title">
+            <h2 id="power-title">All-Day Battery<br>&amp; Dock Ready</h2>
+            <p>Fast USB-C charging and seamless multi-tracker pairing out of the box.</p>
+          </section>
+        </div>
+
+        <div id="sequence-loader" class="sequence-loader" hidden>
+          <div><span>Loading tracker</span><span id="loading-value" aria-hidden="true">0%</span></div>
+          <progress id="loading-progress" max="36" value="0" aria-label="Loading tracker frames"></progress>
+        </div>
+
+        <div class="story-controls shell">
+          <a class="scroll-cue" href="#architecture">
+            <span class="scroll-mouse" aria-hidden="true"></span>
+            <span>Scroll to explore</span>
+          </a>
+          <nav class="story-nav" aria-label="Tracker chapters">
+            <div class="story-progress" aria-hidden="true"><span></span></div>
+            <a href="#overview" aria-current="location">Overview</a>
+            <a href="#architecture">Sensors</a>
+            <a href="#comfort">Comfort</a>
+            <a href="#power">Power</a>
+          </nav>
+        </div>
+      </div>
+    </div>
+
+    <section class="specs-section" id="specs" aria-labelledby="specs-title">
+      <div class="shell">
+        <h2 class="section-title" id="specs-title">Hardware Specs</h2>
+        <dl class="spec-grid">
+          <div class="spec-card">
+            <span class="spec-icon" aria-hidden="true"><svg><use href="#icon-radio"/></svg></span>
+            <dt>Connectivity</dt>
+            <dd>2.4GHz Enhanced ShockBurst <span>(nRF52840)</span></dd>
+          </div>
+          <div class="spec-card">
+            <span class="spec-icon" aria-hidden="true"><svg><use href="#icon-sensor"/></svg></span>
+            <dt>Sensors</dt>
+            <dd>LSM6DSV 6-Axis IMU <span>+ QMC6309 Magnetometer</span></dd>
+          </div>
+          <div class="spec-card">
+            <span class="spec-icon" aria-hidden="true"><svg><use href="#icon-headset"/></svg></span>
+            <dt>Compatibility</dt>
+            <dd>SteamVR, VRChat, <span>&amp; SlimeVR Server</span></dd>
+          </div>
+          <div class="spec-card">
+            <span class="spec-icon" aria-hidden="true"><svg><use href="#icon-origin"/></svg></span>
+            <dt>Origin</dt>
+            <dd>Designed, 3D-Engineered <span>&amp; Assembled in Saudi Arabia</span></dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="shop-section" id="shop" aria-labelledby="shop-title">
+      <div class="shop-inner shell">
+        <h2 class="section-title" id="shop-title">Step Into Full-Body Presence.</h2>
+        <p>Order your KhotaVR tracker set today or join our community for setup guides, updates, and live support.</p>
+        <div class="shop-actions">
+          <a class="button button-order" href="https://salla.sa/khotaVR" target="_blank" rel="noopener">
+            <svg aria-hidden="true"><use href="#icon-bag"/></svg><span>Order on Salla</span>
+          </a>
+          <a class="button button-discord" href="https://discord.gg/KxxTCTnbuf" target="_blank" rel="noopener">
+            <svg aria-hidden="true"><use href="#icon-discord"/></svg><span>Join our Discord</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <small>&copy; 2026 KhotaVR (<span lang="ar" dir="rtl">خُطى</span>) <span class="footer-separator" aria-hidden="true">&middot;</span> Made with pride in Saudi Arabia.</small>
+  </footer>
+</body>
+</html>
+
+
+
